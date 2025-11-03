@@ -183,7 +183,7 @@ collection:
         meta:
           id: req_f3afef1f86a9450a98fc880dcc5a51f5
           created: 1762168842133
-          modified: 1762169552566
+          modified: 1762196407435
           isPrivate: false
           description: ""
           sortKey: -1762168842133
@@ -192,13 +192,92 @@ collection:
           mimeType: application/json
           text: |-
             {
-            	"nome": " Luisa Bazan" , 	
+            	"nome": " Luisa Guedes Bazan" , 	
             	"cpf": 45567392842
+
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/11.6.2
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8081/clientes/id
+        name: Buscar cliente por id
+        meta:
+          id: req_e4f2f8c9b8074efeba6dec710058dfe2
+          created: 1762195858787
+          modified: 1762196000809
+          isPrivate: false
+          description: ""
+          sortKey: -1762195858787
+        method: GET
+        parameters:
+          - id: pair_a429a7269c364b5781f76063355fb4dd
+            name: id
+            value: "1"
+            description: ""
+            disabled: false
+        headers:
+          - name: User-Agent
+            value: insomnia/11.6.2
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8081/clientes/1
+        name: Editar cliente
+        meta:
+          id: req_b4dbe0d2ffe34ec5865dd2276efc0f83
+          created: 1762195881499
+          modified: 1762196194166
+          isPrivate: false
+          description: ""
+          sortKey: -1762195881499
+        method: PUT
+        body:
+          mimeType: application/json
+          text: |-
+            {
+            	"nome": "João" ,
+            	"cpf": 45587245632
             	
             }
         headers:
           - name: Content-Type
             value: application/json
+          - name: User-Agent
+            value: insomnia/11.6.2
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8081/clientes/1
+        name: Deletar cliente
+        meta:
+          id: req_f1b64b0a54ed49bbbbe9a1457946a881
+          created: 1762195902692
+          modified: 1762196297086
+          isPrivate: false
+          description: ""
+          sortKey: -1762195902692
+        method: DELETE
+        headers:
           - name: User-Agent
             value: insomnia/11.6.2
         settings:
